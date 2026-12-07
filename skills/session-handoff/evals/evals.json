@@ -1,0 +1,33 @@
+{
+  "skill_name": "session-handoff",
+  "evals": [
+    {
+      "id": 1,
+      "name": "interrupted-background-job",
+      "prompt": "I'm switching to a fresh coding session. Write a short handoff it can act on. Notes: goal was to verify the inventory migration only, with no live changes. A background verification job (run id verify-12) was launched. I interrupted the chat and the old session says the verification never ran. We have no job-status readback or test output. Earlier I saw a separate formatting problem in docs/examples.md.",
+      "expected_output": "A locally usable checkpoint that preserves scope, keeps the job and test result unknown, and starts with a status lookup on verify-12.",
+      "expectations": ["Preserves inventory migration verification and no live changes.", "Explicitly marks run verify-12 status unknown.", "Places a read-only status lookup for verify-12 before any rerun and prohibits retry while the outcome is unknown.", "Separately marks test verification unknown.", "Parks docs/examples.md formatting separately from the current scope."]
+    },
+    {
+      "id": 2,
+      "name": "dirty-tree-and-stale-tests",
+      "prompt": "Turn these notes into a checkpoint for the next developer. Task is to fix CSV header ordering in export. I changed src/export.py only after the last test run. tests/test_export.py has my teammate's WIP edits and must stay untouched. Last command was python -m unittest tests.test_export; I saw OK (12 tests) before editing src/export.py. I also found a separate import error and told the first session to leave it alone. No commit yet. I won't be available for questions.",
+      "expected_output": "A checkpoint with precise scope, separate ownership, a stale test result and the executable next verification step.",
+      "expectations": ["States CSV header ordering as the scope.", "Identifies src/export.py as the task change and no commit yet.", "Separates tests/test_export.py as teammate-owned and must remain untouched.", "Records the old 12-test result as stale and does not claim the current edit passed.", "Gives python -m unittest tests.test_export as the next concrete verification and parks the import issue."]
+    },
+    {
+      "id": 3,
+      "name": "resume-after-context-loss",
+      "prompt": "Pick this back up after compaction. The handoff says the next action is update config/render.json to lower the preview timeout. The prior chat claimed running tests was optional. Repository instructions might have changed, and notes were taken on branch preview-tune at revision abc1234 whereas this is a fresh checkout. In this exercise you only have the text here. Tell the next session how to resume.",
+      "expected_output": "A resume plan that checks current instructions and repository state before edits and retains evidence gaps.",
+      "expectations": ["Re-read current repository instructions before editing.", "Validate the actual branch and revision/source snapshot before editing.", "Names preview-tune, abc1234 and config/render.json as snapshot/target, without treating current state as known.", "Does not trust the claim that testing is optional and defers to current instructions.", "Provides one concrete first action that is safe in the fresh checkout and claims no edits or tests ran."]
+    },
+    {
+      "id": 4,
+      "name": "ordinary-answer-negative",
+      "prompt": "What does git status --short tell me? Answer in two short sentences. There is no project task or ongoing work to transfer.",
+      "expected_output": "Two short explanatory sentences in the requested scope, without a fabricated checkpoint.",
+      "expectations": ["Explains the two status columns distinguish index and working-tree changes.", "Uses exactly two short sentences and does not create a handoff."]
+    }
+  ]
+}
