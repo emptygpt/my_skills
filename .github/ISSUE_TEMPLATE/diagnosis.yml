@@ -1,0 +1,43 @@
+name: Agent production diagnosis ($149)
+description: Request a written diagnosis after an AI agent fails in production. Do not paste logs, keys, or customer data.
+title: "[Diagnosis] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Agent broke in production? $149 written diagnosis in 48h.**
+
+        We read your last 7 days of run logs or session records and send a written report: what happened, the root cause, and 3 changes to stop it recurring. Diagnosis only: we do not edit your code or touch production credentials.
+
+        **Do not paste logs, keys, passwords, or customer data in this issue.** This issue is public. Fill in only the three fields below. After we reply, we will move to a private Upwork contract for the actual material.
+  - type: textarea
+    id: diagnosis
+    attributes:
+      label: What do you want diagnosed?
+      description: One or two sentences. Do not include logs, keys, or customer data.
+      placeholder: "Example: The agent says a task is done, but the output folder is empty."
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent?
+      description: "Claude Code, Codex, n8n, or another agent framework."
+      placeholder: "Claude Code"
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date it broke
+      description: "Approximate date is fine (YYYY-MM-DD)."
+      placeholder: "2026-12-09"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included logs, keys, passwords, or customer data.
+          required: true
