@@ -1,0 +1,29 @@
+{
+  "title": "灯笼铺（原创示例）",
+  "episode": "第1集",
+  "source": "本仓库自编示例故事",
+  "format": "video_16x9",
+  "characters_file": "characters.yaml",
+  "panels": [
+    {"id": "P01", "beat": "B1", "shot": "远景", "camera": "缓推", "setting": "lantern_street",
+     "characters": [], "action": "雨夜长街，所有铺子都关了门，只有街角一间灯笼铺亮着",
+     "action_en": "rainy night street, every shop closed, only one lantern shop at the corner still lit",
+     "mood": "冷清", "props": ["纸灯笼"], "subtitle": ["宵禁前一刻", "长街只剩一盏灯"], "duration_s": 6,
+     "source_quote": "示例"},
+    {"id": "P02", "beat": "B2", "shot": "中景", "camera": "横移", "setting": "lantern_street",
+     "characters": ["aying"], "action": "阿萤踮起脚，把最后一盏纸灯笼挂上屋檐的竹钩",
+     "action_en": "the girl stands on tiptoe hanging the last paper lantern on a bamboo hook under the eaves",
+     "mood": "疲惫但倔强", "props": ["纸灯笼", "竹钩"], "subtitle": ["卖掉这盏就收摊"], "duration_s": 5,
+     "source_quote": "示例"},
+    {"id": "P03", "beat": "B3", "shot": "大特写", "camera": "固定", "setting": "lantern_street",
+     "characters": [], "action": "纸灯笼里没有灯芯，一团小火苗悬在空中，像一张脸慢慢转过来",
+     "action_en": "inside the paper lantern there is no wick, a small flame floats in the air and slowly turns like a face looking back, no person",
+     "mood": "诡异", "props": ["纸灯笼"], "color_accent": "火苗的橙红", "subtitle": ["可灯芯还没点"], "duration_s": 5,
+     "source_quote": "示例"},
+    {"id": "P04", "beat": "B4", "shot": "近景", "camera": "缓推", "setting": "lantern_street",
+     "characters": ["patrol"], "action": "巡夜人停在铺前，斗笠下抬起眼睛，盯着那盏灯",
+     "action_en": "the night watchman stops in front of the shop and raises his eyes from under the bamboo hat, staring at the lantern",
+     "mood": "警觉", "props": ["铜锣"], "subtitle": ["「这灯，谁点的？」"], "duration_s": 6,
+     "source_quote": "示例"}
+  ]
+}

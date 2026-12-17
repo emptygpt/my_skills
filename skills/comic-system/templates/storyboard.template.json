@@ -1,0 +1,16 @@
+{
+  "title": "书名",
+  "episode": "第1集",
+  "source": "《书名》第1章，链接",
+  "format": "video_16x9",
+  "characters_file": "characters.yaml",
+  "panels": [
+    {
+      "id": "P01", "beat": "B1", "shot": "远景", "camera": "缓推", "setting": "place_id",
+      "characters": [], "action": "建立场景：在哪、什么时候、多少人",
+      "action_en": "establishing: where, when, how many people",
+      "mood": "压抑", "props": [], "subtitle": ["第一句字幕"], "duration_s": 5,
+      "source_quote": "原文一句"
+    }
+  ]
+}

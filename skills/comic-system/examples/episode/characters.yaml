@@ -1,0 +1,32 @@
+# 原创示例角色。规则见 references/characters.md
+characters:
+  aying:
+    name: 阿萤
+    role: 灯笼铺的女孩
+    age: 约 15 岁
+    anchor_zh: "十五岁的清瘦少女，皮肤白里透黄，双丫髻用红绳扎着，右眉尾有一道浅疤，眼神倔强，穿洗旧的靛蓝短袄和灰布围裙"
+    anchor_en: "slender 15-year-old girl, fair warm skin, twin hair buns tied with red string, faint small scar at the end of her right eyebrow, stubborn eyes, faded indigo short jacket with a grey cloth apron"
+    hands_zh: "少女纤细的手，指尖沾着竹篾划痕，靛蓝袖口"
+    hands_en: "slender girl's hands with small bamboo-strip scratches on the fingertips, faded indigo sleeve"
+    must_have: [红绳双丫髻, 右眉尾浅疤, 靛蓝短袄]
+    forbidden: [华丽衣服, 大眼日漫脸]
+    ref_images: []
+    seed: null
+  patrol:
+    name: 巡夜人
+    role: 打更巡夜的中年人
+    age: 四十多岁
+    anchor_zh: "四十多岁的瘦高男人，长脸，下巴一圈短胡茬，斗笠压得很低，披深褐蓑衣，腰间挂一面小铜锣"
+    anchor_en: "tall thin man in his forties, long face, short stubble around the jaw, bamboo hat pulled low, dark brown straw rain cape, small bronze gong hanging at his waist"
+    must_have: [斗笠, 蓑衣, 腰间铜锣]
+    forbidden: [盔甲, 年轻帅气]
+    ref_images: []
+    seed: null
+
+settings:
+  lantern_street:
+    name: 雨夜长街·灯笼铺
+    anchor_zh: "雨夜的青石长街，两侧木楼都已关门，只有街角一间小灯笼铺亮着暖光，屋檐下挂满竹骨纸灯笼，地面积水倒映灯影"
+    anchor_en: "a rainy night street paved with bluestone, wooden shops on both sides all closed, only a small lantern shop at the corner glowing warm, bamboo-and-paper lanterns hanging under the eaves, puddles reflecting the lights"
+    short_zh: "屋檐下的纸灯笼，背景是虚化的雨夜"
+    short_en: "paper lanterns under the eaves, blurred rainy night behind"

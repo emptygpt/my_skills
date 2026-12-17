@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "comic storyboard",
+  "type": "object",
+  "required": ["title", "source", "format", "characters_file", "panels"],
+  "properties": {
+    "title": {"type": "string"},
+    "episode": {"type": "string"},
+    "source": {"type": "string", "description": "原著书名、章节、链接"},
+    "format": {"enum": ["video_16x9", "strip_vertical"]},
+    "characters_file": {"type": "string"},
+    "panels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "shot", "characters", "action", "subtitle", "duration_s"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^P[0-9]{2}$"},
+          "beat": {"type": "string"},
+          "shot": {"enum": ["远景", "全景", "中景", "中景仰拍", "近景", "过肩近景", "特写", "大特写"]},
+          "camera": {"type": "string", "description": "缓推 / 缓拉 / 横移 / 固定 …"},
+          "setting": {"type": "string"},
+          "characters": {"type": "array", "items": {"type": "string"}, "maxItems": 2},
+          "background_characters": {"type": "array", "items": {"type": "string"}},
+          "detail": {"enum": ["hands"]},
+          "action": {"type": "string"},
+          "action_en": {"type": "string"},
+          "mood": {"type": "string"},
+          "props": {"type": "array", "items": {"type": "string"}},
+          "subtitle": {"type": "array", "items": {"type": "string", "maxLength": 15}, "maxItems": 2},
+          "duration_s": {"type": "number", "minimum": 2, "maximum": 8},
+          "source_quote": {"type": "string"},
+          "color_accent": {"type": "string"},
+          "ui_overlay": {"type": "object", "properties": {"type": {"enum": ["rating_plate"]}, "text": {"type": "string"}}}
+        }
+      }
+    }
+  }
+}

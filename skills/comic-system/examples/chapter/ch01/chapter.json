@@ -1,0 +1,15 @@
+{
+  "chapter": 1, "title": "灯笼铺",
+  "pages": [
+    {"template": "T4", "panels": [
+      {"id": "p01a", "cast": [], "prompt": "high angle establishing view of a rainy night street of closed wooden shops, only one small lantern shop at the corner glowing warm, no person, no figure",
+       "items": [{"type": "caption", "text": "第1章　灯笼铺", "style": "title", "at": [40, 40], "width": 560}]},
+      {"id": "p01b", "cast": ["aying"], "prompt": "medium shot from a low angle, the girl stands on tiptoe hanging the last paper lantern on a bamboo hook under the eaves, rain dripping from the roof",
+       "items": [{"type": "thought", "text": "卖掉这盏就收摊", "at": [60, 60], "width": 260}]},
+      {"id": "p01c", "cast": [], "prompt": "extreme close-up inside a paper lantern: there is no wick, a small flame floats in the air and turns like a face looking back, warm orange the only strong color, no person",
+       "items": [{"type": "sfx", "text": "呼——", "at": [220, 140], "size": 140, "angle": -8, "fill": "#E8873A"}]},
+      {"id": "p01d", "cast": ["patrol"], "prompt": "close-up, the night watchman stops in front of the lantern shop and raises his eyes from under the bamboo hat, staring up at the lantern, leave empty space at the top left",
+       "items": [{"type": "speech", "text": "这灯，谁点的？", "at": [80, 60], "width": 320, "tail": [520, 420]}]}
+    ]}
+  ]
+}

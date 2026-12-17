@@ -1,0 +1,15 @@
+# 运行脚本时生成的东西，不进仓库
+__pycache__/
+**/output/
+**/panels/
+**/img/
+**/anatomy_sheets/
+**/pages/*.jpg
+**/pages/*.json
+prompts.json
+prompts.md
+review_auto.json
+review_auto.md
+*.png
+*.jpg
+*.mp4

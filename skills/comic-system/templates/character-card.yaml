@@ -1,0 +1,21 @@
+# 角色卡模板：复制到 <集目录>/characters.yaml 填写。说明见 references/characters.md
+characters:
+  hero_id:                 # 英文短 id，分镜里用它
+    name: 角色名
+    role: 身份，一句话
+    age: 年龄/体型
+    anchor_zh: "体型年龄，肤色，发型，最醒目的标记（位置写清），眼神，服装"
+    anchor_en: "same thing in English, comma separated, same order"
+    hands_zh: "手部特写用：手的特征，袖口"
+    hands_en: "hands-only description"
+    must_have: [看得见的硬特征1, 硬特征2, 硬特征3]
+    forbidden: [最容易被带偏的东西]
+    ref_images: []         # refs/hero_turnaround.png
+    seed: null
+
+settings:
+  place_id:
+    anchor_zh: "完整场景描述（远景/中景用）"
+    anchor_en: "full setting description"
+    short_zh: "特写用的短场景"
+    short_en: "short setting for close-ups"
