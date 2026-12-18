@@ -6,10 +6,10 @@
 
 chapter.json:
 {
-  "chapter": 1, "title": "一斤一分银",
+  "chapter": 1, "title": "灯笼铺",
   "pages": [
     {"template": "T5", "panels": [
-       {"id": "p01a", "cast": ["chenpi"], "prompt": "英文画面描述（不含画风和角色外貌）",
+       {"id": "p01a", "cast": ["aying"], "prompt": "英文画面描述（不含画风和角色外貌）",
         "image": "可选，复用已有图片的路径（相对 chapter.json）", "flip": false, "focus": [0.5, 0.5],
         "items": [compose_page.py 的 items，坐标相对格子]}
     ]}

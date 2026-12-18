@@ -2,7 +2,7 @@
 """把分镜 storyboard.json + 角色卡 characters.yaml 拼成每一格的生图提示词。
 
 用法:
-  python3 build_prompts.py storyboard.json [--style ../style/style-guide.md] [--out prompts]
+  python3 build_prompts.py storyboard.json [--out prompts]
 输出:
   <out>.json  机器用（每格 zh/en 正向、负向、参考图、种子）
   <out>.md    人看的，可直接复制到即梦 / 可灵 / 豆包 / Flux / SDXL

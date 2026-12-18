@@ -1,0 +1,27 @@
+{
+  "chapter": 1, "title": "灯笼铺",
+  "_说明": "每格的 beat 对应 card.json 里第几拍。巡夜人的旱烟袋按全年龄去掉了（见 context.md 分级初筛）。",
+  "pages": [
+    {"template": "T4", "panels": [
+      {"id": "p01a", "beat": 1, "cast": [], "prompt": "high angle establishing view of a rainy night street of closed wooden shops, only one small lantern shop at the corner glowing warm, no person, no figure",
+       "items": [{"type": "caption", "text": "第1章　灯笼铺", "style": "title", "at": [40, 40], "width": 560}]},
+      {"id": "p01b", "beat": 1, "cast": ["aying"], "prompt": "medium shot from a low angle, the girl stands on tiptoe hanging the last paper lantern on a bamboo hook under the eaves, rain dripping from the roof",
+       "items": [{"type": "thought", "text": "卖掉这盏就收摊", "at": [60, 60], "width": 260}]},
+      {"id": "p01c", "beat": 2, "cast": [], "prompt": "extreme close-up inside a paper lantern: there is no wick, a small flame floats in the air and turns like a face looking back, warm orange the only strong color, no person",
+       "items": [{"type": "sfx", "text": "呼——", "at": [220, 140], "size": 140, "angle": -8, "fill": "#E8873A"}]},
+      {"id": "p01d", "beat": 3, "cast": ["patrol"], "prompt": "close-up, the night watchman stops in front of the lantern shop and raises his eyes from under the bamboo hat, staring up at the lantern, leave empty space at the top left",
+       "items": [{"type": "speech", "text": "这灯，谁点的？", "at": [80, 60], "width": 320, "tail": [520, 420]}]}
+    ]},
+    {"template": "T4", "panels": [
+      {"id": "p02a", "beat": 3, "cast": ["aying"], "prompt": "medium close-up, the girl lifts her chin and answers too quickly, hands gripping her apron, lantern light on one side of her face, leave empty space at the top right",
+       "items": [{"type": "speech", "text": "我。", "at": [1100, 60], "width": 200, "tail": [900, 360]}]},
+      {"id": "p02b", "beat": 4, "cast": [], "prompt": "close-up of the paper lantern under the eaves, the floating flame snaps sideways and points straight out of the lantern, trembling, warm orange the only strong color, no person, no figure",
+       "items": [{"type": "sfx", "text": "噗", "at": [180, 120], "size": 120, "angle": 10, "fill": "#E8873A"}]},
+      {"id": "p02c", "beat": 4, "cast": ["patrol"], "prompt": "close-up from a low angle, the night watchman pushes his bamboo hat up with one finger, not smiling, eyes fixed on the girl outside the frame, rain running off the hat brim",
+       "items": [{"type": "speech", "text": "它不喜欢别人骗它。", "at": [60, 60], "width": 360, "tail": [300, 420]}]},
+      {"id": "p02d", "beat": 5, "cast": ["patrol"], "prompt": "wide shot from behind, the night watchman walks away into the rain down the empty bluestone street, the small gong at his waist, the glowing lantern shop small in the background, leave empty space at the top",
+       "items": [{"type": "speech", "text": "明晚这个时候，", "at": [80, 60], "width": 360, "tail": [800, 900]},
+                 {"type": "speech", "text": "它会问你第二个问题。", "at": [600, 260], "width": 420, "tail": [800, 900]}]}
+    ]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "book": "灯笼铺",
+  "chapter_no": 1,
+  "title": "灯笼铺",
+  "word_count_est": 600,
+  "summary": "雨夜灯笼铺里出现一盏无芯自亮的灯，阿萤撒谎被灯焰揭穿，巡夜人看见了。",
+  "opening": {"type": "场景铺陈", "desc": "雨夜长街只剩灯笼铺亮着"},
+  "beats": [
+    {"idx": 1, "type": "铺垫", "desc": "阿萤挂最后一盏灯，想收摊", "share_pct": 20, "reader_emotion": "平淡", "function": "定场景和人物处境"},
+    {"idx": 2, "type": "信息揭示", "desc": "灯里没有灯芯，火苗像脸一样转过来", "share_pct": 25, "reader_emotion": "好奇", "function": "抛出异常，立金手指"},
+    {"idx": 3, "type": "冲突", "desc": "巡夜人问谁点的灯，阿萤撒谎", "share_pct": 20, "reader_emotion": "紧张", "function": "外人闯入，逼出谎话"},
+    {"idx": 4, "type": "转折", "desc": "灯焰转向阿萤晃动，谎话被揭穿", "share_pct": 20, "reader_emotion": "紧张", "function": "规则第一次演示"},
+    {"idx": 5, "type": "钩子", "desc": "巡夜人说明晚它会问第二个问题", "share_pct": 15, "reader_emotion": "期待", "function": "约定下一章的事件"}
+  ],
+  "payoff": {"has_payoff": false, "type": "无", "desc": "无", "setup_ref": "无"},
+  "ending_hook": {"type": "期待兑现预告", "desc": "明晚灯会问第二个问题", "strength": "强"},
+  "golden_finger": {"used": true, "rule_shown": "R1 火苗转向说谎的人", "new_rule": "无", "cost": "无"},
+  "info_gap": [{"type": "对手知道而主角不知", "desc": "巡夜人知道这盏灯的来历，阿萤不知道"}],
+  "smart_moment": {"has": false, "desc": "无", "relies_on_dumb_opponent": "否", "note": "无"},
+  "state_changes": {"power_level": "无", "resources": ["无芯灯"], "relations": ["阿萤和巡夜人认识了"], "foreshadow_planted": ["巡夜人的旧旱烟袋", "第二个问题"], "foreshadow_resolved": []},
+  "characters": [
+    {"name": "阿萤", "role": "主角", "first_appear": true},
+    {"name": "巡夜人", "role": "导师", "first_appear": true}
+  ],
+  "style": {"pov": "第三人称限知", "dialogue_ratio": "低", "sentence_rhythm": "短句为主", "humor": "无", "inner_monologue": "少", "sample_phrase": "不信鬼神，只信手艺"},
+  "note": "无"
+}
