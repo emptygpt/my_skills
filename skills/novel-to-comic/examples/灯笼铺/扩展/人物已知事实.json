@@ -1,0 +1,12 @@
+{
+  "schema": "novel-ext/knowledge@1",
+  "_说明": "人物已知事实，只能追加。读者也是一个 who。用 tools/ledger.py fact add / fact learn 维护。truth 取值：作者真相 / 公开事实 / 表象 / 误导",
+  "facts": [
+    {"id": "F1", "fact": "无芯灯的火苗会转向说谎的人", "truth": "公开事实", "since_chapter": 1,
+     "known_by": [{"who": "读者", "since": 1}, {"who": "阿萤", "since": 1}, {"who": "巡夜人", "since": 1}]},
+    {"id": "F2", "fact": "巡夜人是灯笼铺上一任主人", "truth": "作者真相", "since_chapter": 1,
+     "known_by": [{"who": "巡夜人", "since": 1}]},
+    {"id": "F3", "fact": "回答灯的问题会忘掉一件事", "truth": "公开事实", "since_chapter": 2,
+     "known_by": [{"who": "读者", "since": 2}, {"who": "阿萤", "since": 2}]}
+  ]
+}

@@ -23,6 +23,8 @@ description: 把网文/小说做成国风淡彩漫画或动态漫的整套流程
 | 7 | references/review.md | 全部 | `review_auto.md` + `review.md`（打分 + 重做清单） | 总分 ≥80 且无红线才发布 |
 | 8 | 重做 | review.md 的重做清单 | 回到第 4 或第 5 步，只重做被点名的格子 | 最多 2 轮，还不过就改分镜 |
 
+从自己写的小说开始（novel-system 的书项目）：先用 `novel-to-comic` 打包，第 1 步的输入就是 `chNN/source.md + card.json + context.md`，见 references/adapt.md。
+
 画风：`references/style-guide.md`。模板：`templates/`。样例：`examples/episode/`（动态漫一集）和 `examples/chapter/`（漫画一章一页）。
 
 ## 规矩
@@ -30,7 +32,7 @@ description: 把网文/小说做成国风淡彩漫画或动态漫的整套流程
 - 画风只有一个出处：`references/style-guide.md`。不要在单格提示词里临时加风格词。
 - 角色只有一个出处：`characters.yaml`。改角色先改卡，再重跑第 4 步。
 - 每次重做都在 review.md 里记一行：哪格、为什么、改了什么。
-- 发布前过一遍 references/review.md 的「发布前」：AI 标注、原著来源、改编授权。
+- 发布前过一遍 references/review.md 的「发布前」：AI 标注、原著来源、改编授权、内容分级。
 - 花钱的步骤（付费出图、重出图）先跟用户确认数量和总价。
 
 ## 命令

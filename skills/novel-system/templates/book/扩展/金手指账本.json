@@ -1,0 +1,32 @@
+{
+  "schema": "novel-ext/ledger@1",
+  "_说明": "金手指账本。规则写清楚后运行 python tools/ledger.py lock 锁定；次数和资源的当前值由 usage_log 推导，不要手改。",
+  "golden_finger": {
+    "name": "（待定）",
+    "rules": [
+      {
+        "id": "R1",
+        "text": "（待定）核心规则：触发条件与效果",
+        "locked": false
+      },
+      {
+        "id": "R2",
+        "text": "（待定）限制：什么情况下不能用",
+        "locked": false
+      },
+      {
+        "id": "R3",
+        "text": "（待定）代价：每次使用付出什么",
+        "locked": false
+      }
+    ],
+    "counters": {},
+    "costs": [],
+    "upgrade_path": [],
+    "counterplay": [],
+    "feedback_every_n_chapters": 5
+  },
+  "resources": {},
+  "locked_digest": null,
+  "usage_log": []
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "novel-to-comic/handoff@1",
+  "book": "../灯笼铺",
+  "chapters": [
+    {
+      "no": 1,
+      "title": "灯笼铺",
+      "file": "正文/第001章_灯笼铺.md",
+      "sha": "d897cdf9a281b47e",
+      "chars": 377
+    }
+  ],
+  "card_from": "拆书/灯笼铺/cards/0001.json",
+  "characters": [
+    {
+      "name": "阿萤",
+      "id": "aying",
+      "count": 3
+    },
+    {
+      "name": "巡夜人",
+      "id": "patrol",
+      "count": 2
+    }
+  ],
+  "rights": "own",
+  "rating": "all-ages",
+  "novel_accepted": true,
+  "packed_at": "2026-12-18T06:08:15Z",
+  "pack_count": 1
+}
